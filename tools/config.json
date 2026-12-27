@@ -1,0 +1,33 @@
+{
+ "n": 4834,
+ "name": "Knitting & Crochet Curator",
+ "function": "knitting & crochet curator with annotated selection, criteria, personal rankings and local recommendations",
+ "palette": "#ffd670",
+ "layout": "fitting",
+ "port": 48340,
+ "defaults": [
+  42.0,
+  10.5,
+  2.0,
+  7.0
+ ],
+ "result": [
+  31.5,
+  4.5,
+  24.5,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (rows and swatches)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M30 96 L86 26 M46 96 L96 34\" stroke=\"#ffd670\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"88\" cy=\"24\" r=\"7\" fill=\"#ffd670\"/><circle cx=\"98\" cy=\"32\" r=\"6\" fill=\"#ffd670\"/><path d=\"M28 70 q12 -12 24 0 q12 12 24 0 M28 86 q12 -12 24 0 q12 12 24 0\" fill=\"none\" stroke=\"#ffd670\" stroke-width=\"4\"/></svg>"
+}
